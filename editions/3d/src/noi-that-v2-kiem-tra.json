@@ -1,0 +1,537 @@
+{
+  "out": [
+    {
+      "scene": "centre",
+      "spots": 5,
+      "frames": [
+        {
+          "time": 12,
+          "triangles": 64976,
+          "luma_stddev": 72.1
+        },
+        {
+          "time": 18.1,
+          "triangles": 51566,
+          "luma_stddev": 62.5
+        },
+        {
+          "time": 21.8,
+          "triangles": 51564,
+          "luma_stddev": 60.0
+        },
+        {
+          "time": 25,
+          "triangles": 51564,
+          "luma_stddev": 58.9
+        },
+        {
+          "time": 26,
+          "triangles": 51564,
+          "luma_stddev": 54.5
+        },
+        {
+          "time": 30.9,
+          "triangles": 51564,
+          "luma_stddev": 60.9
+        },
+        {
+          "time": 33,
+          "triangles": 51564,
+          "luma_stddev": 50.8
+        }
+      ]
+    },
+    {
+      "scene": "crescent",
+      "spots": 6,
+      "frames": [
+        {
+          "time": 14.4,
+          "triangles": 154842,
+          "luma_stddev": 55.0
+        },
+        {
+          "time": 17,
+          "triangles": 154842,
+          "luma_stddev": 56.9
+        },
+        {
+          "time": 19,
+          "triangles": 154842,
+          "luma_stddev": 56.3
+        },
+        {
+          "time": 19.4,
+          "triangles": 154842,
+          "luma_stddev": 56.5
+        },
+        {
+          "time": 24,
+          "triangles": 154842,
+          "luma_stddev": 50.6
+        },
+        {
+          "time": 29,
+          "triangles": 151342,
+          "luma_stddev": 70.3
+        },
+        {
+          "time": 32,
+          "triangles": 151342,
+          "luma_stddev": 68.8
+        },
+        {
+          "time": 34,
+          "triangles": 151342,
+          "luma_stddev": 68.2
+        }
+      ]
+    },
+    {
+      "scene": "tdtu",
+      "spots": 10,
+      "frames": [
+        {
+          "time": 13.6,
+          "triangles": 149118,
+          "luma_stddev": 51.6
+        },
+        {
+          "time": 17.2,
+          "triangles": 149118,
+          "luma_stddev": 52.3
+        },
+        {
+          "time": 21,
+          "triangles": 149114,
+          "luma_stddev": 57.9
+        },
+        {
+          "time": 27.4,
+          "triangles": 148146,
+          "luma_stddev": 64.4
+        },
+        {
+          "time": 35.4,
+          "triangles": 191554,
+          "luma_stddev": 73.9
+        },
+        {
+          "time": 42.2,
+          "triangles": 185874,
+          "luma_stddev": 70.1
+        }
+      ]
+    },
+    {
+      "scene": "metro",
+      "spots": 8,
+      "frames": [
+        {
+          "time": 7.1,
+          "triangles": 57710,
+          "luma_stddev": 56.5
+        },
+        {
+          "time": 10,
+          "triangles": 66524,
+          "luma_stddev": 61.4
+        },
+        {
+          "time": 13.95,
+          "triangles": 66518,
+          "luma_stddev": 62.4
+        },
+        {
+          "time": 18.5,
+          "triangles": 66514,
+          "luma_stddev": 67.1
+        },
+        {
+          "time": 19.5,
+          "triangles": 66514,
+          "luma_stddev": 61.8
+        },
+        {
+          "time": 30,
+          "triangles": 48066,
+          "luma_stddev": 62.9
+        }
+      ]
+    },
+    {
+      "scene": "thaodien",
+      "spots": 3,
+      "frames": [
+        {
+          "time": 6,
+          "triangles": 172678,
+          "luma_stddev": 47.5
+        },
+        {
+          "time": 8,
+          "triangles": 172678,
+          "luma_stddev": 47.9
+        },
+        {
+          "time": 17,
+          "triangles": 172672,
+          "luma_stddev": 40.5
+        },
+        {
+          "time": 24,
+          "triangles": 182018,
+          "luma_stddev": 70.6
+        },
+        {
+          "time": 30,
+          "triangles": 172652,
+          "luma_stddev": 51.9
+        }
+      ]
+    },
+    {
+      "scene": "gavanthanh",
+      "spots": 3,
+      "frames": [
+        {
+          "time": 9.45,
+          "triangles": 208542,
+          "luma_stddev": 54.4
+        },
+        {
+          "time": 9.8,
+          "triangles": 208542,
+          "luma_stddev": 54.4
+        },
+        {
+          "time": 11,
+          "triangles": 208540,
+          "luma_stddev": 52.3
+        },
+        {
+          "time": 13,
+          "triangles": 208540,
+          "luma_stddev": 59.3
+        },
+        {
+          "time": 18,
+          "triangles": 197038,
+          "luma_stddev": 44.4
+        },
+        {
+          "time": 28,
+          "triangles": 214892,
+          "luma_stddev": 30.5
+        }
+      ]
+    },
+    {
+      "scene": "gadhqg",
+      "spots": 3,
+      "frames": [
+        {
+          "time": 22,
+          "triangles": 288338,
+          "luma_stddev": 50.2
+        },
+        {
+          "time": 25,
+          "triangles": 288340,
+          "luma_stddev": 44.6
+        },
+        {
+          "time": 29,
+          "triangles": 288344,
+          "luma_stddev": 40.3
+        },
+        {
+          "time": 32,
+          "triangles": 288344,
+          "luma_stddev": 43.0
+        },
+        {
+          "time": 35,
+          "triangles": 288344,
+          "luma_stddev": 41.9
+        }
+      ]
+    },
+    {
+      "scene": "nhahat",
+      "spots": 15,
+      "frames": [
+        {
+          "time": 20.64,
+          "triangles": 111390,
+          "luma_stddev": 75.7
+        },
+        {
+          "time": 24.81,
+          "triangles": 111390,
+          "luma_stddev": 70.4
+        },
+        {
+          "time": 29.19,
+          "triangles": 110906,
+          "luma_stddev": 77.2
+        },
+        {
+          "time": 32.62,
+          "triangles": 106950,
+          "luma_stddev": 60.5
+        },
+        {
+          "time": 37.494,
+          "triangles": 168194,
+          "luma_stddev": 74.9
+        },
+        {
+          "time": 44.73,
+          "triangles": 166466,
+          "luma_stddev": 67.9
+        },
+        {
+          "time": 57.46,
+          "triangles": 168194,
+          "luma_stddev": 48.0
+        }
+      ]
+    },
+    {
+      "scene": "dinh",
+      "spots": 5,
+      "frames": [
+        {
+          "time": 25,
+          "triangles": 25548,
+          "luma_stddev": 59.6
+        },
+        {
+          "time": 28.45,
+          "triangles": 25548,
+          "luma_stddev": 68.4
+        },
+        {
+          "time": 31.6,
+          "triangles": 86498,
+          "luma_stddev": 60.5
+        },
+        {
+          "time": 35.5,
+          "triangles": 86498,
+          "luma_stddev": 60.0
+        },
+        {
+          "time": 38.9,
+          "triangles": 86498,
+          "luma_stddev": 46.7
+        }
+      ]
+    },
+    {
+      "scene": "buudien",
+      "spots": 4,
+      "frames": [
+        {
+          "time": 16,
+          "triangles": 198270,
+          "luma_stddev": 47.6
+        },
+        {
+          "time": 21,
+          "triangles": 198348,
+          "luma_stddev": 42.3
+        },
+        {
+          "time": 27,
+          "triangles": 195780,
+          "luma_stddev": 48.2
+        },
+        {
+          "time": 33,
+          "triangles": 146640,
+          "luma_stddev": 54.1
+        }
+      ]
+    },
+    {
+      "scene": "benthanh",
+      "spots": 9,
+      "frames": [
+        {
+          "time": 22,
+          "triangles": 193038,
+          "luma_stddev": 41.0
+        },
+        {
+          "time": 27,
+          "triangles": 192854,
+          "luma_stddev": 49.6
+        },
+        {
+          "time": 31,
+          "triangles": 192800,
+          "luma_stddev": 51.2
+        },
+        {
+          "time": 36,
+          "triangles": 192792,
+          "luma_stddev": 48.9
+        },
+        {
+          "time": 41,
+          "triangles": 192638,
+          "luma_stddev": 60.1
+        },
+        {
+          "time": 46,
+          "triangles": 192624,
+          "luma_stddev": 53.3
+        },
+        {
+          "time": 50,
+          "triangles": 192624,
+          "luma_stddev": 49.2
+        }
+      ]
+    },
+    {
+      "scene": "binhtay",
+      "spots": 6,
+      "frames": [
+        {
+          "time": 19,
+          "triangles": 121442,
+          "luma_stddev": 50.6
+        },
+        {
+          "time": 23,
+          "triangles": 121406,
+          "luma_stddev": 52.2
+        },
+        {
+          "time": 28,
+          "triangles": 121370,
+          "luma_stddev": 53.4
+        },
+        {
+          "time": 34,
+          "triangles": 121132,
+          "luma_stddev": 57.7
+        },
+        {
+          "time": 39,
+          "triangles": 121132,
+          "luma_stddev": 53.3
+        }
+      ]
+    },
+    {
+      "scene": "phohoa",
+      "spots": 6,
+      "frames": [
+        {
+          "time": 15,
+          "triangles": 136106,
+          "luma_stddev": 55.4
+        },
+        {
+          "time": 20,
+          "triangles": 87722,
+          "luma_stddev": 56.0
+        },
+        {
+          "time": 23.4,
+          "triangles": 129404,
+          "luma_stddev": 60.6
+        },
+        {
+          "time": 34,
+          "triangles": 129068,
+          "luma_stddev": 53.8
+        }
+      ]
+    },
+    {
+      "scene": "comtam",
+      "spots": 5,
+      "frames": [
+        {
+          "time": 12.2,
+          "triangles": 77624,
+          "luma_stddev": 62.6
+        },
+        {
+          "time": 15.76,
+          "triangles": 77624,
+          "luma_stddev": 69.1
+        },
+        {
+          "time": 19.267,
+          "triangles": 75158,
+          "luma_stddev": 67.4
+        },
+        {
+          "time": 20.4,
+          "triangles": 60130,
+          "luma_stddev": 63.8
+        },
+        {
+          "time": 27.6,
+          "triangles": 60130,
+          "luma_stddev": 78.6
+        }
+      ]
+    },
+    {
+      "scene": "tandinh",
+      "spots": 4,
+      "frames": [
+        {
+          "time": 21.7,
+          "triangles": 91954,
+          "luma_stddev": 74.6
+        },
+        {
+          "time": 25.61,
+          "triangles": 91954,
+          "luma_stddev": 52.0
+        },
+        {
+          "time": 30.15,
+          "triangles": 90094,
+          "luma_stddev": 64.3
+        },
+        {
+          "time": 34.523,
+          "triangles": 90094,
+          "luma_stddev": 49.2
+        }
+      ]
+    },
+    {
+      "scene": "ussh",
+      "spots": 5,
+      "frames": [
+        {
+          "time": 24.8,
+          "triangles": 26944,
+          "luma_stddev": 65.7
+        },
+        {
+          "time": 29.204,
+          "triangles": 26944,
+          "luma_stddev": 70.0
+        },
+        {
+          "time": 34.526,
+          "triangles": 26944,
+          "luma_stddev": 76.3
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "network_requests": []
+}

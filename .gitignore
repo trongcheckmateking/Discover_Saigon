@@ -1,0 +1,7 @@
+node_modules/
+__pycache__/
+*.pyc
+editions/3d/src/bundle.js
+editions/3d/src/registry.js
+editions/3d/src/Hen-Nhau-O-Sai-Gon-3D.html
+/Hen-Nhau-O-Sai-Gon-v6.html

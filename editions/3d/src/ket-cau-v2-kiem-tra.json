@@ -1,0 +1,548 @@
+[
+  {
+    "id": "centre",
+    "label": "upper 0 12.05",
+    "expected": 4.734999999999999,
+    "got": 4.735,
+    "passed": true
+  },
+  {
+    "id": "centre",
+    "label": "upper 0 13.34",
+    "expected": 4.734999999999999,
+    "got": 4.735,
+    "passed": true
+  },
+  {
+    "id": "centre",
+    "label": "upper 0 14.62",
+    "expected": 4.734999999999999,
+    "got": 4.735,
+    "passed": true
+  },
+  {
+    "id": "centre",
+    "label": "lower 0 12.11",
+    "expected": 0.012,
+    "got": 0.014,
+    "passed": true
+  },
+  {
+    "id": "centre",
+    "label": "lower 0 13.34",
+    "expected": 0.012,
+    "got": 0.014,
+    "passed": true
+  },
+  {
+    "id": "centre",
+    "label": "lower 0 14.62",
+    "expected": 0.012,
+    "got": 0.0125,
+    "passed": true
+  },
+  {
+    "id": "centre",
+    "label": "upper 1 12.05",
+    "expected": 9.285,
+    "got": 9.285,
+    "passed": true
+  },
+  {
+    "id": "centre",
+    "label": "upper 1 13.34",
+    "expected": 9.285,
+    "got": 9.285,
+    "passed": true
+  },
+  {
+    "id": "centre",
+    "label": "upper 1 14.62",
+    "expected": 9.285,
+    "got": 9.285,
+    "passed": true
+  },
+  {
+    "id": "centre",
+    "label": "lower 1 12.11",
+    "expected": 4.734999999999999,
+    "got": 4.735,
+    "passed": true
+  },
+  {
+    "id": "centre",
+    "label": "lower 1 13.34",
+    "expected": 4.734999999999999,
+    "got": 4.735,
+    "passed": true
+  },
+  {
+    "id": "centre",
+    "label": "lower 1 14.62",
+    "expected": 4.734999999999999,
+    "got": 4.735,
+    "passed": true
+  },
+  {
+    "id": "centre",
+    "label": "upper 2 12.05",
+    "expected": 13.834999999999999,
+    "got": 13.835,
+    "passed": true
+  },
+  {
+    "id": "centre",
+    "label": "upper 2 13.34",
+    "expected": 13.834999999999999,
+    "got": 13.835,
+    "passed": true
+  },
+  {
+    "id": "centre",
+    "label": "upper 2 14.62",
+    "expected": 13.834999999999999,
+    "got": 13.835,
+    "passed": true
+  },
+  {
+    "id": "centre",
+    "label": "lower 2 12.11",
+    "expected": 9.285,
+    "got": 9.285,
+    "passed": true
+  },
+  {
+    "id": "centre",
+    "label": "lower 2 13.34",
+    "expected": 9.285,
+    "got": 9.285,
+    "passed": true
+  },
+  {
+    "id": "centre",
+    "label": "lower 2 14.62",
+    "expected": 9.285,
+    "got": 9.285,
+    "passed": true
+  },
+  {
+    "id": "centre",
+    "label": "upper 3 12.05",
+    "expected": 18.384999999999998,
+    "got": 18.385,
+    "passed": true
+  },
+  {
+    "id": "centre",
+    "label": "upper 3 13.34",
+    "expected": 18.384999999999998,
+    "got": 18.385,
+    "passed": true
+  },
+  {
+    "id": "centre",
+    "label": "upper 3 14.62",
+    "expected": 18.384999999999998,
+    "got": 18.385,
+    "passed": true
+  },
+  {
+    "id": "centre",
+    "label": "lower 3 12.11",
+    "expected": 13.834999999999999,
+    "got": 13.835,
+    "passed": true
+  },
+  {
+    "id": "centre",
+    "label": "lower 3 13.34",
+    "expected": 13.834999999999999,
+    "got": 13.835,
+    "passed": true
+  },
+  {
+    "id": "centre",
+    "label": "lower 3 14.62",
+    "expected": 13.834999999999999,
+    "got": 13.835,
+    "passed": true
+  },
+  {
+    "id": "crescent",
+    "label": "balcony 0 5.55",
+    "expected": 0,
+    "got": 0.0215,
+    "passed": true
+  },
+  {
+    "id": "crescent",
+    "label": "balcony 0 7.19",
+    "expected": 0,
+    "got": 0.012,
+    "passed": true
+  },
+  {
+    "id": "crescent",
+    "label": "balcony 0 9.45",
+    "expected": 0,
+    "got": 0.012,
+    "passed": true
+  },
+  {
+    "id": "crescent",
+    "label": "balcony 0 11.54",
+    "expected": 0,
+    "got": 0.012,
+    "passed": true
+  },
+  {
+    "id": "crescent",
+    "label": "balcony 0 12.38",
+    "expected": 0,
+    "got": 0.012,
+    "passed": true
+  },
+  {
+    "id": "crescent",
+    "label": "balcony 1 5.55",
+    "expected": 5.625,
+    "got": 5.6465,
+    "passed": true
+  },
+  {
+    "id": "crescent",
+    "label": "balcony 1 7.19",
+    "expected": 5.625,
+    "got": 5.625,
+    "passed": true
+  },
+  {
+    "id": "crescent",
+    "label": "balcony 1 9.45",
+    "expected": 5.625,
+    "got": 5.625,
+    "passed": true
+  },
+  {
+    "id": "crescent",
+    "label": "balcony 1 11.54",
+    "expected": 5.625,
+    "got": 5.625,
+    "passed": true
+  },
+  {
+    "id": "crescent",
+    "label": "balcony 1 12.38",
+    "expected": 5.625,
+    "got": 5.625,
+    "passed": true
+  },
+  {
+    "id": "crescent",
+    "label": "balcony 2 5.55",
+    "expected": 11.25,
+    "got": 11.2715,
+    "passed": true
+  },
+  {
+    "id": "crescent",
+    "label": "balcony 2 7.19",
+    "expected": 11.25,
+    "got": 11.25,
+    "passed": true
+  },
+  {
+    "id": "crescent",
+    "label": "balcony 2 9.45",
+    "expected": 11.25,
+    "got": 11.25,
+    "passed": true
+  },
+  {
+    "id": "crescent",
+    "label": "balcony 2 11.54",
+    "expected": 11.25,
+    "got": 11.25,
+    "passed": true
+  },
+  {
+    "id": "crescent",
+    "label": "balcony 2 12.38",
+    "expected": 11.25,
+    "got": 11.25,
+    "passed": true
+  },
+  {
+    "id": "crescent",
+    "label": "balcony 3 5.55",
+    "expected": 16.875,
+    "got": 16.8965,
+    "passed": true
+  },
+  {
+    "id": "crescent",
+    "label": "balcony 3 7.19",
+    "expected": 16.875,
+    "got": 16.875,
+    "passed": true
+  },
+  {
+    "id": "crescent",
+    "label": "balcony 3 9.45",
+    "expected": 16.875,
+    "got": 16.875,
+    "passed": true
+  },
+  {
+    "id": "crescent",
+    "label": "balcony 3 11.54",
+    "expected": 16.875,
+    "got": 16.875,
+    "passed": true
+  },
+  {
+    "id": "crescent",
+    "label": "balcony 3 12.38",
+    "expected": 16.875,
+    "got": 16.875,
+    "passed": true
+  },
+  {
+    "id": "crescent",
+    "label": "balcony 4 5.55",
+    "expected": 22.5,
+    "got": 22.5215,
+    "passed": true
+  },
+  {
+    "id": "crescent",
+    "label": "balcony 4 7.19",
+    "expected": 22.5,
+    "got": 22.5,
+    "passed": true
+  },
+  {
+    "id": "crescent",
+    "label": "balcony 4 9.45",
+    "expected": 22.5,
+    "got": 22.5,
+    "passed": true
+  },
+  {
+    "id": "crescent",
+    "label": "balcony 4 11.54",
+    "expected": 22.5,
+    "got": 22.5,
+    "passed": true
+  },
+  {
+    "id": "crescent",
+    "label": "balcony 4 12.38",
+    "expected": 22.5,
+    "got": 22.5,
+    "passed": true
+  },
+  {
+    "id": "tdtu",
+    "label": "F1 12.8",
+    "expected": 5.2,
+    "got": 5.225,
+    "passed": true
+  },
+  {
+    "id": "tdtu",
+    "label": "F1 13.35",
+    "expected": 5.2,
+    "got": 5.225,
+    "passed": true
+  },
+  {
+    "id": "tdtu",
+    "label": "F1 13.63",
+    "expected": 5.2,
+    "got": 5.225,
+    "passed": true
+  },
+  {
+    "id": "tdtu",
+    "label": "F1 13.83",
+    "expected": 5.2,
+    "got": 5.206,
+    "passed": true
+  },
+  {
+    "id": "metro",
+    "label": "B1 upper -1.938",
+    "expected": -0.058,
+    "got": 0.0065,
+    "passed": true
+  },
+  {
+    "id": "metro",
+    "label": "B1 upper -2.109",
+    "expected": -0.058,
+    "got": 0.0065,
+    "passed": true
+  },
+  {
+    "id": "metro",
+    "label": "B1 lower -8.62",
+    "expected": -3.635,
+    "got": -3.6002,
+    "passed": true
+  },
+  {
+    "id": "metro",
+    "label": "B1 lower -8.74",
+    "expected": -3.635,
+    "got": -3.6305,
+    "passed": true
+  },
+  {
+    "id": "metro",
+    "label": "B1 lower -9.11",
+    "expected": -3.635,
+    "got": -3.632,
+    "passed": true
+  },
+  {
+    "id": "metro",
+    "label": "B1 lower -9.91",
+    "expected": -3.635,
+    "got": -3.632,
+    "passed": true
+  },
+  {
+    "id": "thaodien",
+    "label": "transfer -42.48",
+    "expected": 6.22,
+    "got": 6.2205,
+    "passed": true
+  },
+  {
+    "id": "thaodien",
+    "label": "transfer -42.32",
+    "expected": 6.22,
+    "got": 6.2205,
+    "passed": true
+  },
+  {
+    "id": "thaodien",
+    "label": "transfer -42.21",
+    "expected": 6.22,
+    "got": 6.2205,
+    "passed": true
+  },
+  {
+    "id": "thaodien",
+    "label": "transfer -41.96",
+    "expected": 6.22,
+    "got": 6.2205,
+    "passed": true
+  },
+  {
+    "id": "gavanthanh",
+    "label": "transfer 50.98",
+    "expected": 5.734,
+    "got": 5.7355,
+    "passed": true
+  },
+  {
+    "id": "gavanthanh",
+    "label": "transfer 51.34",
+    "expected": 5.734,
+    "got": 5.7355,
+    "passed": true
+  },
+  {
+    "id": "gavanthanh",
+    "label": "transfer 51.61",
+    "expected": 5.734,
+    "got": 5.74,
+    "passed": true
+  },
+  {
+    "id": "gadhqg",
+    "label": "bridge -1 13.49",
+    "expected": 6.571,
+    "got": 6.591,
+    "passed": true
+  },
+  {
+    "id": "gadhqg",
+    "label": "bridge -1 13.78",
+    "expected": 6.571,
+    "got": 6.591,
+    "passed": true
+  },
+  {
+    "id": "gadhqg",
+    "label": "bridge -1 13.93",
+    "expected": 6.571,
+    "got": 6.578,
+    "passed": true
+  },
+  {
+    "id": "gadhqg",
+    "label": "pavement -1 25.61",
+    "expected": 0.307,
+    "got": 0.362,
+    "passed": true
+  },
+  {
+    "id": "gadhqg",
+    "label": "pavement -1 25.81",
+    "expected": 0.307,
+    "got": 0.362,
+    "passed": true
+  },
+  {
+    "id": "gadhqg",
+    "label": "pavement -1 26.12",
+    "expected": 0.307,
+    "got": 0.2495,
+    "passed": true
+  },
+  {
+    "id": "gadhqg",
+    "label": "bridge 1 13.49",
+    "expected": 6.571,
+    "got": 6.591,
+    "passed": true
+  },
+  {
+    "id": "gadhqg",
+    "label": "bridge 1 13.78",
+    "expected": 6.571,
+    "got": 6.591,
+    "passed": true
+  },
+  {
+    "id": "gadhqg",
+    "label": "bridge 1 13.93",
+    "expected": 6.571,
+    "got": 6.578,
+    "passed": true
+  },
+  {
+    "id": "gadhqg",
+    "label": "pavement 1 25.61",
+    "expected": 0.307,
+    "got": 0.362,
+    "passed": true
+  },
+  {
+    "id": "gadhqg",
+    "label": "pavement 1 25.81",
+    "expected": 0.307,
+    "got": 0.362,
+    "passed": true
+  },
+  {
+    "id": "gadhqg",
+    "label": "pavement 1 26.12",
+    "expected": 0.307,
+    "got": 0.2495,
+    "passed": true
+  }
+]

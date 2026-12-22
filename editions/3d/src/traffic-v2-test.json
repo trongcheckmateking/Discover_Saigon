@@ -1,0 +1,154 @@
+{
+  "leloi": {
+    "vehicles": {
+      "scooter": 16,
+      "car": 12,
+      "bus": 2
+    },
+    "instances": 1756,
+    "drawCalls": 19,
+    "models": [
+      "suv-glass",
+      "suv-roof",
+      "bus-hull",
+      "sedan-glass",
+      "sedan-roof"
+    ]
+  },
+  "leduan": {
+    "vehicles": {
+      "scooter": 85,
+      "car": 32,
+      "bus": 1
+    },
+    "instances": 6819,
+    "drawCalls": 19,
+    "models": [
+      "suv-glass",
+      "suv-roof",
+      "sedan-glass",
+      "sedan-roof",
+      "bus-hull"
+    ]
+  },
+  "nguyenhuutho": {
+    "vehicles": {
+      "scooter": 88,
+      "bus": 2,
+      "car": 32
+    },
+    "instances": 6995,
+    "drawCalls": 19,
+    "models": [
+      "bus-hull",
+      "sedan-glass",
+      "sedan-roof",
+      "suv-glass",
+      "suv-roof"
+    ]
+  },
+  "dongkhoi": {
+    "vehicles": {
+      "scooter": 51,
+      "car": 14
+    },
+    "instances": 3893,
+    "drawCalls": 16,
+    "models": [
+      "sedan-glass",
+      "sedan-roof",
+      "suv-glass",
+      "suv-roof"
+    ]
+  },
+  "binhkhanh": {
+    "fleet": [
+      {
+        "vehicles": {
+          "car": 19,
+          "scooter": 58
+        },
+        "instances": 4465,
+        "drawCalls": 16,
+        "models": [
+          "sedan-glass",
+          "sedan-roof",
+          "suv-glass",
+          "suv-roof"
+        ]
+      },
+      {
+        "vehicles": {
+          "car": 5,
+          "scooter": 24
+        },
+        "instances": 1568,
+        "drawCalls": 14,
+        "models": [
+          "sedan-glass",
+          "sedan-roof"
+        ]
+      },
+      {
+        "vehicles": {
+          "scooter": 6
+        },
+        "instances": 351,
+        "drawCalls": 10,
+        "models": []
+      },
+      {
+        "vehicles": {
+          "car": 5,
+          "scooter": 6
+        },
+        "instances": 611,
+        "drawCalls": 16,
+        "models": [
+          "suv-glass",
+          "suv-roof",
+          "sedan-glass",
+          "sedan-roof"
+        ]
+      }
+    ],
+    "shots": [
+      0,
+      3.925,
+      6.31,
+      9.064,
+      9.7,
+      12.4,
+      14.86,
+      18.22,
+      20.92,
+      21.55,
+      24.61,
+      28.053,
+      31.391,
+      32.09,
+      35.19,
+      38.42
+    ]
+  },
+  "hothiky": {
+    "fleet": {
+      "vehicles": {
+        "scooter": 6
+      },
+      "instances": 246,
+      "drawCalls": 9,
+      "models": []
+    },
+    "shots": [
+      0,
+      5,
+      9,
+      13,
+      18,
+      23,
+      29,
+      35
+    ]
+  }
+}
